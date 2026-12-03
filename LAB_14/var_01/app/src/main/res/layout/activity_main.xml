@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="64dp"
+    android:background="#FFF9ED">
+
+    <ImageView
+        android:id="@+id/imageSun"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:src="@drawable/ic_sun"
+        android:contentDescription="Солнце" />
+
+    <TextView
+        android:id="@+id/textWelcome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:text="Добро пожаловать!"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#333333" />
+
+    <TextView
+        android:id="@+id/textInfo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Ваши личные заметки"
+        android:textColor="#555555"
+
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/textInfo2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Долгое нажатие на заметку вызывает меню"
+        android:textColor="#555555"
+
+        android:textSize="12sp" />
+
+    <Button
+        android:id="@+id/buttonNext"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:backgroundTint="#FFC107"
+        android:textColor="#333333"
+        android:text="Вперед" />
+
+</LinearLayout>
